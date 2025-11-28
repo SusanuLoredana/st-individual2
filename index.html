@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Album Foto</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Album Foto</h1>
+    </header>
+
+    <section class="gallery">
+        <!-- AICI ADAUGI FOTOGRAFIILE -->
+        <div class="card"><img src="images/pexels-karolina-2031292-27498019.jpg" alt="Fotografie 1" onclick="openImage(this.src)"></div>
+        <div class="card"><img src="images/pexels-kim-gamara-1666639-8692414.jpg" alt="Fotografie 2" onclick="openImage(this.src)"></div>
+        <div class="card"><img src="images/pexels-cosmin-gavris-2437254-12703324.jpg" alt="Fotografie 3"onclick="openImage(this.src)"></div>
+        <div class="card"><img src="images/pexels-nbasak-34410178.jpg" alt="Fotografie 4"onclick="openImage(this.src)"></div>
+        <div class="card"><img src="images/pexels-roman-odintsov-6342939.jpg" alt="Fotografie 5"onclick="openImage(this.src)"></div>
+        <div class="card"><img src="images/pexels-sabrina-so-3320814-13519285.jpg" alt="Fotografie 6"onclick="openImage(this.src)"></div>
+        <div class="card"><img src="images/1.jpg" onclick="openImage(this.src)"></div>
+        <div class="card"><img src="images/2.jpg" alt="Fotografie 4" onclick="openImage(this.src)"></div>
+        <div class="card"><img src="images/3.jpg" alt="Fotografie 5" onclick="openImage(this.src)"></div>
+        <div class="card"><img src="images/4.jpg" alt="Fotografie 6"onclick="openImage(this.src)"></div>
+    </section>
+
+    <div id="lightbox" class="lightbox" onclick="closeImage()">
+        <img id="lightbox-img">
+    </div>
+    
+    <script>
+    function openImage(src) {
+        document.getElementById("lightbox-img").src = src;
+        document.getElementById("lightbox").style.display = "flex";
+    }
+    
+    function closeImage() {
+        document.getElementById("lightbox").style.display = "none";
+    }
+    </script>
+    
+</body>
+</html>
